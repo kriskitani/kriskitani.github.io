@@ -108,3 +108,6 @@ University of Southern California (BS, Electrical Engineering 2000)
 
 
 
+<footer style="margin-top: 1.5rem; color: #626262; font-size: 0.6875rem; line-height: 1.5;">
+  <p>Due to the volume of research inquiries I receive, I am unable to respond to all emails. My primary research and mentoring responsibilities are to students at Carnegie Mellon University. I do not offer research internships, mentorship, or research supervision to high school students and generally do not accept unsolicited requests for research opportunities from students at other universities.</p>
+</footer>
