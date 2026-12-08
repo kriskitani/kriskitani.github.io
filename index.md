@@ -68,7 +68,7 @@ His research projects span the areas of computer vision, machine learning and hu
 In particular, his research interests lie at the intersection of first-person vision, human activity modeling and inverse reinforcement learning.
 His work has been awarded the Marr Prize honorable mention at ICCV 2017, best paper honorable mention at CHI 2017 and CHI 2020, best paper at W4A 2017 and 2019, best application paper ACCV 2014 and best paper honorable mention ECCV 2012.
 
-[NSF-STYLE BIOSKETCH (PDF)](./Kitani_Biosketch.pdf)
+[Biosketch](./Kitani_Biosketch.pdf)
 
 
 **Chronological**
