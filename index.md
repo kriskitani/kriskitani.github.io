@@ -40,6 +40,7 @@ We build real-world systems to enable cyber-physical interaction including weara
 * Navyata Sanghvi (RI PhD)
 * [Jyun-Ting Song](https://jyuntins.github.io/) (RI PhD)
 * [Yuan Li](https://y-u-a-n-l-i.github.io/) (RI PhD)
+* [Haotong Zhang](https://www.ri.cmu.edu/ri-people/haotong-zhang/) (RI MS)
 * [Shirley Ma](https://shirleymaxx.github.io/) (RI PD)
 * [Nicolas Ugrinovic](https://nicolasugrinovic.github.io/) (RI PD)
 * David Whitewholf (RI PS)
