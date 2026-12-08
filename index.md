@@ -98,14 +98,14 @@ University of Southern California (BS, Electrical Engineering 2000)
 [F20](./courses/syllabus/Computer_Vision_16_720B_Syllabus_Fall_2020.pdf),
 [S18](./courses/syllabus/16720_S18_Computer_Vision_Syllabus.pdf)
 * Undergraduate Computer Vision (16-385) - 
-[F19](./courses/syllabus/16385_F19_Computer_Vision_Syllabus.pdf), S17, S16, S15, S14
+[F19](./courses/syllabus/16385_F19_Computer_Vision_Syllabus.pdf), S17, [S16](./courses/syllabus/16385_S16_Computer_Vision_Syllabus.pdf), [S15](./courses/syllabus/16385_S15_Computer_Vision_Syllabus.pdf), S14
 * Computational Photography (15-463) - F16, F15, F14, F13
 * Statistical Techniques in Robotics (16-831) - 
 [S22](./courses/syllabus/RoboStats_16_831_Syllabus_Spring_2022.pdf),
 [S21](./courses/syllabus/RoboStats_16_831_Syllabus_Spring_2021.pdf),
 [S20](./courses/syllabus/RoboStats_16_831_Syllabus_Spring_2020.pdf),
 [S19](./courses/syllabus/RoboStats_16_831_Syllabus_Spring_2019.pdf),
-[F18](./courses/syllabus/RoboStats_16_831_Syllabus_Fall_2018.pdf), S18, F17, F16, F15
+[F18](./courses/syllabus/RoboStats_16_831_Syllabus_Fall_2018.pdf), S18, [F17](./courses/syllabus/RoboStats_16_831_Syllabus_Fall_2017.pdf), F16, F15
 
 
 
