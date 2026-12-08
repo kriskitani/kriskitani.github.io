@@ -1,2 +1,6 @@
 name: Kris Kitani PhD
 title: null
+
+# Keep previously published syllabus URLs working.
+include:
+  - ".courses"
