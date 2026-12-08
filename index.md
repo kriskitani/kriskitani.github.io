@@ -105,7 +105,7 @@ University of Southern California (BS, Electrical Engineering 2000)
 [S21](./courses/syllabus/RoboStats_16_831_Syllabus_Spring_2021.pdf),
 [S20](./courses/syllabus/RoboStats_16_831_Syllabus_Spring_2020.pdf),
 [S19](./courses/syllabus/RoboStats_16_831_Syllabus_Spring_2019.pdf),
-[F18](./courses/syllabus/RoboStats_16_831_Syllabus_Fall_2018.pdf), S18, [F17](./courses/syllabus/RoboStats_16_831_Syllabus_Fall_2017.pdf), F16, F15
+[F18](./courses/syllabus/RoboStats_16_831_Syllabus_Fall_2018.pdf), [S18](./courses/syllabus/RoboStats_16_831_Syllabus_Spring_2018.pdf), [F17](./courses/syllabus/RoboStats_16_831_Syllabus_Fall_2017.pdf), F16, F15
 
 
 
